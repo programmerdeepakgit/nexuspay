@@ -1,0 +1,26 @@
+# Local secrets and production configuration
+htdocs/config.local.php
+.env
+.env.*
+!.env.example
+
+# User/customer data and uploads
+htdocs/storage/uploads/*
+!htdocs/storage/uploads/.htaccess
+htdocs/storage/logs/*
+!htdocs/storage/logs/.htaccess
+*.sql.bak
+*.dump
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependencies / generated artifacts
+vendor/
+node_modules/
+coverage/
+.phpunit.cache/
